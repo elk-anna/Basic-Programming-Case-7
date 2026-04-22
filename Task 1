@@ -1,0 +1,22 @@
+text = "mang kasir aplikasi sederhana"
+
+words = 0
+characters = 0
+in_word = False
+
+for ch in text:
+    if ch != " ":
+        characters += 1
+        if not in_word:
+            words += 1
+            in_word = True
+    else:
+        in_word = False
+
+print("words =", words)
+print("characters =", characters)
+
+
+
+words = 4
+characters = 28
